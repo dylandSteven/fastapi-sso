@@ -1,14 +1,14 @@
 # FastAPI SSO
 
 ![Supported Python Versions](https://img.shields.io/pypi/pyversions/fastapi-sso)
-[![Test coverage](https://codecov.io/gh/tomasvotava/fastapi-sso/graph/badge.svg?token=SIFCTVSSOS)](https://codecov.io/gh/tomasvotava/fastapi-sso)
-![Tests Workflow Status](https://img.shields.io/github/actions/workflow/status/tomasvotava/fastapi-sso/test.yml?label=tests)
-![Lint Workflow Status](https://img.shields.io/github/actions/workflow/status/tomasvotava/fastapi-sso/lint.yml?label=ruff)
-![Mypy Workflow Status](https://img.shields.io/github/actions/workflow/status/tomasvotava/fastapi-sso/lint.yml?label=mypy)
-![Black Workflow Status](https://img.shields.io/github/actions/workflow/status/tomasvotava/fastapi-sso/lint.yml?label=black)
-![CodeQL Workflow Status](https://img.shields.io/github/actions/workflow/status/tomasvotava/fastapi-sso/codeql-analysis.yml?label=CodeQL)
+[![Test coverage](https://codecov.io/gh/dylandSteven/fastapi-sso/graph/badge.svg?token=SIFCTVSSOS)](https://codecov.io/gh/dylandSteven/fastapi-sso)
+![Tests Workflow Status](https://img.shields.io/github/actions/workflow/status/dylandSteven/fastapi-sso/test.yml?label=tests)
+![Lint Workflow Status](https://img.shields.io/github/actions/workflow/status/dylandSteven/fastapi-sso/lint.yml?label=ruff)
+![Mypy Workflow Status](https://img.shields.io/github/actions/workflow/status/dylandSteven/fastapi-sso/lint.yml?label=mypy)
+![Black Workflow Status](https://img.shields.io/github/actions/workflow/status/dylandSteven/fastapi-sso/lint.yml?label=black)
+![CodeQL Workflow Status](https://img.shields.io/github/actions/workflow/status/dylandSteven/fastapi-sso/codeql-analysis.yml?label=CodeQL)
 ![PyPi weekly downloads](https://img.shields.io/pypi/dw/fastapi-sso)
-![Project License](https://img.shields.io/github/license/tomasvotava/fastapi-sso)
+![Project License](https://img.shields.io/github/license/dylandSteven/fastapi-sso)
 ![PyPi Version](https://img.shields.io/pypi/v/fastapi-sso)
 
 FastAPI plugin to enable SSO to most common providers (such as Facebook login, Google login and login via
@@ -17,9 +17,9 @@ Microsoft Office 365 account).
 This allows you to implement the famous `Login with Google/Facebook/Microsoft` buttons functionality on your
 backend very easily.
 
-**Documentation**: [https://tomasvotava.github.io/fastapi-sso/](https://tomasvotava.github.io/fastapi-sso/)
+**Documentation**: [https://dylandSteven.github.io/fastapi-sso/](https://dylandSteven.github.io/fastapi-sso/)
 
-**Source Code**: [https://github.com/tomasvotava/fastapi-sso](https://github.com/tomasvotava/fastapi-sso/)
+**Source Code**: [https://github.com/dylandSteven/fastapi-sso](https://github.com/dylandSteven/fastapi-sso/)
 
 ## Demo site
 
@@ -29,7 +29,7 @@ Medium articles about FastAPI and FastAPI SSO.
 
 Be sure to see his tutorials, follow him and show him some appreciation!
 
-Please see his [announcement](https://github.com/tomasvotava/fastapi-sso/discussions/150) with all the links.
+Please see his [announcement](https://github.com/dylandSteven/fastapi-sso/discussions/150) with all the links.
 
 Quick links for the eager ones:
 
@@ -43,7 +43,7 @@ Quick links for the eager ones:
 A race condition bug in the login flow that could, in rare cases, allow one user
 to assume the identity of another due to concurrent login requests was recently discovered
 by [@parikls](https://github.com/parikls).
-This issue was reported in [#186](https://github.com/tomasvotava/fastapi-sso/issues/186) and has been resolved
+This issue was reported in [#186](https://github.com/dylandSteven/fastapi-sso/issues/186) and has been resolved
 in version `0.16.0`.
 
 **Details of the Fix:**
@@ -81,17 +81,8 @@ Thanks to both [@parikls](https://github.com/parikls) and the community for help
 security of `fastapi-sso`. If you encounter any issues or potential vulnerabilities, please report them
 immediately so they can be addressed.
 
-For more details, refer to Issue [#186](https://github.com/tomasvotava/fastapi-sso/issues/186)
-and PR [#189](https://github.com/tomasvotava/fastapi-sso/pull/189).
-
-## Support this project
-
-If you'd like to support this project, consider [buying me a coffee ☕](https://www.buymeacoffee.com/tomas.votava).
-I tend to process Pull Requests faster when properly caffeinated 😉.
-
-<a href="https://www.buymeacoffee.com/tomas.votava" target="_blank">
-<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
-    alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+For more details, refer to Issue [#186](https://github.com/dylandSteven/fastapi-sso/issues/186)
+and PR [#189](https://github.com/dylandSteven/fastapi-sso/pull/189).
 
 ## Supported login providers
 
@@ -103,21 +94,9 @@ I tend to process Pull Requests faster when properly caffeinated 😉.
 - Spotify
 - Fitbit
 - Github (credits to [Brandl](https://github.com/Brandl) for hint using `accept` header)
-- generic (see [docs](https://tomasvotava.github.io/fastapi-sso/reference/sso.generic/))
+- generic (see [docs](https://dylandSteven.github.io/fastapi-sso/reference/sso.generic/))
 - Notion
 - Twitter (X)
-
-### Contributed
-
-- Kakao (by Jae-Baek Song - [thdwoqor](https://github.com/thdwoqor))
-- Naver (by 1tang2bang92) - [1tang2bang92](https://github.com/1tang2bang92)
-- Gitlab (by Alessandro Pischedda) - [Cereal84](https://github.com/Cereal84)
-- Line (by Jimmy Yeh) - [jimmyyyeh](https://github.com/jimmyyyeh)
-- LinkedIn (by Alessandro Pischedda) - [Cereal84](https://github.com/Cereal84)
-- Yandex (by Akim Faskhutdinov) – [akimrx](https://github.com/akimrx)
-- Seznam (by Tomas Koutek) - [TomasKoutek](https://github.com/TomasKoutek)
-- Discord (by Kaelian Baudelet) - [afi-dev](https://github.com/afi-dev)
-- Bitbucket (by Kaelian Baudelet) - [afi-dev](https://github.com/afi-dev)
 
 See [Contributing](#contributing) for a guide on how to contribute your own login provider.
 
@@ -138,4 +117,4 @@ poetry add fastapi-sso
 ## Contributing
 
 If you'd like to contribute and add your specific login provider, please see
-[Contributing](https://tomasvotava.github.io/fastapi-sso/contributing) file.
+[Contributing](https://dylandSteven.github.io/fastapi-sso/contributing) file.
